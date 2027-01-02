@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420">
+  <defs>
+    <style>
+      .plum { fill: #76576D; }
+      .pink { fill: #F3C6D8; }
+      .lavender { fill: #DCCBEA; }
+      .cream { fill: #FFF0DC; }
+      .sage { fill: #D5E5D8; }
+    </style>
+  </defs>
+
+  <!-- Calendar cycle arc -->
+  <path d="M145 175 A105 105 0 1 1 355 175"
+        fill="none" stroke="#76576D" stroke-width="9"
+        stroke-linecap="round"/>
+
+  <rect x="190" y="55" width="13" height="35" rx="6.5" class="plum"/>
+  <rect x="297" y="55" width="13" height="35" rx="6.5" class="plum"/>
+
+  <!-- Sparkle -->
+  <path d="M320 115 Q325 135 345 140 Q325 145 320 165
+           Q315 145 295 140 Q315 135 320 115Z" class="plum"/>
+
+  <!-- Lotus petals -->
+  <path d="M250 280 C205 235 130 205 150 105
+           C165 135 215 140 228 190
+           C240 225 245 255 250 280Z" class="pink"/>
+
+  <path d="M250 280 C260 215 280 160 350 145
+           C320 190 335 225 250 280Z" class="lavender"/>
+
+  <path d="M250 280 C190 240 155 245 110 210
+           C115 265 175 285 250 280Z" class="sage"/>
+
+  <path d="M250 280 C225 230 210 200 218 170
+           C260 205 275 240 250 280Z" class="cream"/>
+
+  <!-- Flowing ribbon -->
+  <path d="M140 280 C180 320 220 315 250 290
+           C290 255 335 270 370 300
+           C320 275 290 300 250 315
+           C205 335 170 320 140 280Z" class="plum"/>
+
+  <path d="M250 315 C300 285 330 285 370 300
+           C325 295 300 325 250 315Z" class="pink"/>
+
+  <!-- Wordmark -->
+  <text x="250" y="375"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="55"
+        font-weight="bold"
+        letter-spacing="-2"
+        class="plum">FlowCare</text>
+
+  <!-- Underline -->
+  <path d="M110 393 Q250 410 390 393"
+        fill="none" stroke="#F3C6D8"
+        stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Blossom accent -->
+  <circle cx="400" cy="393" r="5" class="pink"/>
+  <circle cx="410" cy="385" r="5" class="lavender"/>
+  <circle cx="415" cy="397" r="5" class="sage"/>
+</svg>

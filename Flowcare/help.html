@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>help</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .help-heading {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #fff0f5;
+}
+
+.help-heading h1 {
+    color: #a65d7d;
+    font-size: 30px;
+}
+
+.help-heading p {
+    color: #88747f;
+    font-size: 15px;
+}
+
+
+/* Introduction */
+
+.help-intro {
+    text-align: center;
+    margin: 25px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 10px;
+}
+
+.help-intro h2 {
+    color: #a65d7d;
+}
+
+.help-intro p {
+    line-height: 1.7;
+}
+
+
+/* FAQ Section */
+
+.faq-section {
+    margin: 25px;
+}
+
+.faq-section h2,
+.concern-section h2,
+.myth-section h2 {
+    color: #a65d7d;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.faq-card {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border: 1px solid #f0dce6;
+    border-radius: 10px;
+}
+
+.faq-card h3 {
+    color: #b56a8c;
+    font-size: 17px;
+}
+
+.faq-card p {
+    color: #665660;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* Common Concerns */
+
+.concern-section {
+    margin: 25px;
+    padding: 20px;
+    background-color: #f9eff5;
+    border-radius: 12px;
+}
+
+.concern-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.concern-card {
+    background-color: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.concern-card h3 {
+    color: #a65d7d;
+}
+
+.concern-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Myths vs Facts */
+
+.myth-section {
+    margin: 25px;
+}
+
+.myth-card {
+    background-color: white;
+    border-left: 5px solid #bd7293;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.myth-card h3 {
+    color: #a65d7d;
+}
+
+.myth-card p {
+    color: #665660;
+    line-height: 1.5;
+}
+
+
+/* Contact Section */
+
+.contact-section {
+    background-color: #f7edf3;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #a65d7d;
+}
+
+.contact-section form {
+    background-color: white;
+    padding: 25px;
+    max-width: 450px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.contact-section label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #795b6b;
+    font-weight: bold;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #e5cbd8;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section button {
+    background-color: #bd7293;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+.contact-section button:hover {
+    background-color: #995473;
+}
+
+.disclaimer {
+    font-size: 12px;
+    color: #88747f;
+    line-height: 1.5;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .concern-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .concern-card {
+        width: 85%;
+    }
+
+    .contact-section form {
+        width: 85%;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <div class="help-heading">
+
+    <h1>We're Here to Help! 🌸</h1>
+
+    <p>
+        Your questions matter. Explore menstrual health
+        information and find helpful guidance.
+    </p>
+
+</div>
+<div class="help-intro">
+
+    <h2>Welcome to FlowCare Help Desk</h2>
+
+    <p>
+        Menstrual health can sometimes be confusing.
+        Our help desk provides educational information
+        to help you understand your body and make
+        informed healthcare decisions.
+    </p>
+
+</div>
+
+
+<!-- Frequently Asked Questions -->
+
+<div class="faq-section">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-card">
+
+        <h3>1. What is a menstrual cycle?</h3>
+
+        <p>
+            A menstrual cycle is the natural process
+            in which the body prepares for a possible
+            pregnancy. It begins on the first day of
+            one period and ends when the next period begins.
+        </p>
+
+    </div>
+
+
+    <div class="faq-card">
+
+        <h3>2. What is PMS?</h3>
+
+        <p>
+            PMS stands for Premenstrual Syndrome.
+            It refers to physical and emotional changes
+            that some people experience before their periods.
+        </p>
+
+    </div>
+
+
+    <div class="faq-card">
+
+        <h3>3. Are irregular periods normal?</h3>
+
+        <p>
+            Menstrual cycles can vary. However, frequent
+            irregularities or sudden changes in your
+            cycle should be discussed with a healthcare
+            professional.
+        </p>
+
+    </div>
+
+
+    <div class="faq-card">
+
+        <h3>4. How can I maintain menstrual hygiene?</h3>
+
+        <p>
+            Change menstrual products regularly according
+            to their instructions, maintain personal
+            cleanliness and wash your hands before and
+            after changing products.
+        </p>
+
+    </div>
+
+
+    <div class="faq-card">
+
+        <h3>5. When should I consult a doctor?</h3>
+
+        <p>
+            Consult a healthcare professional if you
+            experience severe pain, unusually heavy
+            bleeding, persistent cycle changes or
+            other concerning symptoms.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Common Concerns -->
+
+<div class="concern-section">
+
+    <h2>Understanding Common Concerns</h2>
+
+    <div class="concern-container">
+
+        <div class="concern-card">
+
+            <h3>🌷 Period Pain</h3>
+
+            <p>
+                Learn about menstrual cramps and
+                ways to manage discomfort.
+            </p>
+
+        </div>
+
+
+        <div class="concern-card">
+
+            <h3>🌸 Irregular Cycles</h3>
+
+            <p>
+                Understand possible reasons for
+                changes in menstrual patterns.
+            </p>
+
+        </div>
+
+
+        <div class="concern-card">
+
+            <h3>💗 Menstrual Hygiene</h3>
+
+            <p>
+                Explore healthy hygiene practices
+                during menstruation.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Myth vs Fact -->
+
+<div class="myth-section">
+
+    <h2>Myths vs Facts</h2>
+
+    <div class="myth-card">
+
+        <h3>Myth:</h3>
+
+        <p>Periods are always supposed to last exactly 5 days.</p>
+
+        <h3>Fact:</h3>
+
+        <p>
+            Menstrual duration varies from person to person.
+            A typical period can last around 2 to 7 days.
+        </p>
+
+    </div>
+
+
+    <div class="myth-card">
+
+        <h3>Myth:</h3>
+
+        <p>Menstrual health is not something to discuss openly.</p>
+
+        <h3>Fact:</h3>
+
+        <p>
+            Menstrual health is a normal part of healthcare
+            and should be discussed without shame.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Contact Section -->
+
+<div class="contact-section">
+
+    <h2>Still Have Questions?</h2>
+
+    <p>
+        Send us your question through the form below.
+    </p>
+
+
+    <form>
+
+        <label>Your Name:</label>
+
+        <input type="text" placeholder="Enter your name">
+
+
+        <label>Email Address:</label>
+
+        <input type="email" placeholder="Enter your email">
+
+
+        <label>Your Question:</label>
+
+        <textarea rows="5"
+        placeholder="Write your question here..."></textarea>
+
+
+        <button type="submit">Submit Question</button>
+
+    </form>
+
+    <p class="disclaimer">
+        This form is a front-end demonstration and does
+        not send or store submissions. FlowCare provides
+        educational information, not medical diagnosis.
+    </p>
+
+</div>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>

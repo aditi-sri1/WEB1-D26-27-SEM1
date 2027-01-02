@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .profile-heading {
+    text-align: center;
+    padding: 30px;
+}
+
+.profile-heading h1 {
+    color: #a65d7d;
+}
+
+.profile-heading p {
+    color: #88747f;
+}
+
+
+/* Main Container */
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px 30px 40px;
+}
+
+
+/* Profile Card */
+
+.profile-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0px 3px 8px #eadce3;
+}
+
+.profile-image {
+    background-color: #f5e1eb;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+
+.profile-card h2 {
+    color: #a65d7d;
+    font-size: 20px;
+}
+
+.profile-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #795b6b;
+}
+
+.profile-email {
+    font-size: 13px;
+    color: #98838e;
+}
+
+.profile-card hr {
+    border: 1px solid #f0dce6;
+    margin: 20px 0;
+}
+
+.profile-card h3 {
+    color: #a65d7d;
+}
+
+.detail {
+    text-align: left;
+    font-size: 13px;
+    border-bottom: 1px solid #f3e5ec;
+}
+
+
+/* Settings Section */
+
+.settings-section {
+    width: 550px;
+}
+
+
+/* Individual Setting Cards */
+
+.setting-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 3px 8px #eadce3;
+}
+
+.setting-card h2 {
+    color: #a65d7d;
+    font-size: 19px;
+}
+
+.setting-card p,
+.setting-card li {
+    color: #806c77;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Setting Items */
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5px;
+    border-bottom: 1px solid #f3e5ec;
+    font-size: 14px;
+}
+
+.status {
+    color: #a65d7d;
+    font-weight: bold;
+}
+
+
+/* Profile Button */
+
+.profile-button {
+    display: inline-block;
+    background-color: #bd7293;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.profile-button:hover {
+    background-color: #995473;
+}
+
+
+/* Logout Button */
+
+.logout-button {
+    display: inline-block;
+    background-color: #f5e1eb;
+    color: #a65d7d;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .profile-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        width: 80%;
+    }
+
+    .settings-section {
+        width: 90%;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <div class="profile-heading">
+    <h1>My Profile 🌸</h1>
+    <p>Manage your personal information and preferences.</p>
+</div>
+
+
+<!-- MainContainer -->
+
+<div class="profile-container">
+
+
+    <!-- Personal Info -->
+
+    <div class="profile-card">
+
+        <div class="profile-image">
+            <span>🌷</span>
+        </div>
+
+        <h2>Personal Info</h2>
+
+        <p class="profile-name">Maya Angelou</p>
+        <p class="profile-email">maya@example.com</p>
+
+        <hr>
+
+        <h3>Account Details</h3>
+
+        <div class="detail">
+            <p><b>Full Name:</b> Maya Angelou</p>
+        </div>
+
+        <div class="detail">
+            <p><b>Email:</b> maya@example.com</p>
+        </div>
+
+        <div class="detail">
+            <p><b>Date of Birth:</b> 19 April 1930</p>
+        </div>
+
+        <div class="detail">
+            <p><b>Member Since:</b> January 2027</p>
+        </div>
+
+        <a href="register.html" class="profile-button">
+            Edit Profile
+        </a>
+
+    </div>
+
+
+    <!-- Settings -->
+
+    <div class="settings-section">
+
+
+        <!-- Notification -->
+
+        <div class="setting-card">
+
+            <h2>🔔 Notification Preferences</h2>
+
+            <p>Choose the reminders you would like to receive.</p>
+
+            <div class="setting-item">
+                <span>Period Reminders</span>
+                <span class="status">Enabled</span>
+            </div>
+
+            <div class="setting-item">
+                <span>Wellness Reminders</span>
+                <span class="status">Enabled</span>
+            </div>
+
+            <div class="setting-item">
+                <span>Educational Updates</span>
+                <span class="status">Disabled</span>
+            </div>
+
+        </div>
+
+
+        <!-- Privacy Settings -->
+
+        <div class="setting-card">
+
+            <h2>🔒 Privacy & Security</h2>
+
+            <p>Your personal information deserves care and protection.</p>
+
+            <ul>
+                <li>Keep personal notes confidential.</li>
+                <li>Avoid sharing account credentials.</li>
+                <li>Review your account information regularly.</li>
+            </ul>
+
+            <a href="help.html" class="profile-button">
+                Privacy Information
+            </a>
+
+        </div>
+
+
+        <!-- Account Settings -->
+
+        <div class="setting-card">
+
+            <h2>⚙️ Account Settings</h2>
+
+            <div class="setting-item">
+                <span>Account Type</span>
+                <span>Personal</span>
+            </div>
+
+            <div class="setting-item">
+                <span>Language</span>
+                <span>English</span>
+            </div>
+
+            <div class="setting-item">
+                <span>Website Theme</span>
+                <span>Pastel</span>
+            </div>
+
+            <a href="index.html" class="logout-button">
+                Log Out
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>

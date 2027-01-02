@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        form {
+            display:block;
+            height: 100%;
+            margin: 40px ;
+            padding: 20px;
+            border: 2px solid #b5b0b0;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: white;
+            color:#76576D
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 0px ;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #76576D;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <form>
+        <h1 style="text-align: center;">Register</h1>
+        <label for="username">Full Name:</label><br>
+        <input type="text" id="username" name="username" placeholder="Enter your full name"><hr>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><hr>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password"><hr>
+        <label for="confirm-password">Confirm Password:</label><br>
+        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password"><hr>
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I agree to the Terms and Conditions</label><br>
+        <button type="submit">Register</button><br>
+        <label for="login">Already have an account? </label>
+        <button type="button" id="login" onclick="window.location.href='login.html'">Login</button>
+    </form>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>

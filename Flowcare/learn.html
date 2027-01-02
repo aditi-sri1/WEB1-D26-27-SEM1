@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        learn-heading {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.learn-heading h1 {
+    color: #a65d7d;
+    font-size: 30px;
+}
+
+.learn-heading p {
+    color: #88747f;
+}
+
+.learn-intro {
+    background-color: #f5e1eb;
+    margin: 20px 30px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.learn-intro h2 {
+    color: #a65d7d;
+}
+
+.learn-intro p {
+    line-height: 1.7;
+}
+.learn-section {
+    padding: 20px 30px;
+}
+
+.learn-section > h2 {
+    text-align: center;
+    color: #a65d7d;
+}
+
+.learn-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.learn-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0px 3px 8px #eadce3;
+}
+
+.learn-card h2 {
+    color: #a65d7d;
+    font-size: 18px;
+}
+
+.learn-card p {
+    color: #776771;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.learn-card a {
+    color: #b56a8c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.learn-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* Detailed Information */
+
+.learn-details {
+    background-color: white;
+    margin: 30px;
+    padding: 25px;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+}
+
+.learn-details h2 {
+    color: #a65d7d;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.learn-details p,
+.learn-details li {
+    color: #66545f;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.learn-details ul {
+    padding-left: 25px;
+}
+
+
+/* Myth and Fact Section */
+
+.myth-box {
+    background-color: #fff3f7;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.myth-box hr {
+    border: 0;
+    border-top: 1px solid #eac3d5;
+}
+
+
+/* Bottom Awareness Section */
+
+.learn-footer {
+    background-color: #f6f0fa;
+    margin: 25px 30px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.learn-footer h2 {
+    color: #a65d7d;
+}
+
+.learn-footer p {
+    line-height: 1.6;
+}
+
+.learn-footer a {
+    display: inline-block;
+    background-color: #bd7293;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .learn-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .learn-card {
+        width: 85%;
+    }
+
+    .learn-details {
+        margin: 15px;
+    }
+
+    .learn-intro,
+    .learn-footer {
+        margin: 15px;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <div class="learn-heading">
+    <h1>Learn & Understand 🌷</h1>
+    <p>
+        Knowledge is the first step towards understanding
+        your menstrual health.
+    </p>
+</div>
+<div class="learn-intro">
+    <h2>Let's Talk About Periods!</h2>
+
+    <p>
+        Menstruation is a natural biological process.
+        Understanding your menstrual cycle can help you
+        recognise your body's patterns and take better
+        care of your wellbeing.
+    </p>
+</div>
+<div class="learn-section">
+
+    <h2>Explore Menstrual Health</h2>
+
+    <div class="learn-container">
+
+        <!-- Card 1 -->
+
+        <div class="learn-card">
+            <h2>🌸 Understanding Your Cycle</h2>
+
+            <p>
+                Learn what a menstrual cycle is, how it works
+                and why cycle length can vary.
+            </p>
+
+            <a href="#cycle">Read More →</a>
+        </div>
+
+
+        <!-- Card 2 -->
+
+        <div class="learn-card">
+            <h2>🌼 Four Phases of the Cycle</h2>
+
+            <p>
+                Explore the menstrual, follicular,
+                ovulation and luteal phases.
+            </p>
+
+            <a href="#phases">Read More →</a>
+        </div>
+
+
+        <!-- Card 3 -->
+
+        <div class="learn-card">
+            <h2>💗 Menstrual Hygiene</h2>
+
+            <p>
+                Understand basic hygiene practices
+                and safe menstrual product usage.
+            </p>
+
+            <a href="#hygiene">Read More →</a>
+        </div>
+
+
+        <!-- Card 4 -->
+
+        <div class="learn-card">
+            <h2>🌿 Common Symptoms</h2>
+
+            <p>
+                Learn about common menstrual symptoms
+                and ways to manage everyday discomfort.
+            </p>
+
+            <a href="#symptoms">Read More →</a>
+        </div>
+
+
+        <!-- Card 5 -->
+
+        <div class="learn-card">
+            <h2>🩺 Irregular Periods</h2>
+
+            <p>
+                Understand possible reasons for
+                irregular menstrual cycles and when
+                to seek medical advice.
+            </p>
+
+            <a href="#irregular">Read More →</a>
+        </div>
+
+
+        <!-- Card 6 -->
+
+        <div class="learn-card">
+            <h2>✨ Myths vs Facts</h2>
+
+            <p>
+                Separate common menstrual myths
+                from medically supported facts.
+            </p>
+
+            <a href="#myths">Read More →</a>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Detailed Information -->
+
+<div class="learn-details">
+
+    <h2 id="cycle">1. Understanding Your Menstrual Cycle</h2>
+
+    <p>
+        The menstrual cycle is a natural process that
+        prepares the body for a possible pregnancy.
+        It is counted from the first day of one period
+        to the first day of the next period.
+    </p>
+
+
+    <h2 id="phases">2. Four Phases of the Menstrual Cycle</h2>
+
+    <ul>
+        <li>
+            <b>Menstrual Phase:</b>
+            The uterine lining sheds, resulting in menstrual bleeding.
+        </li>
+
+        <li>
+            <b>Follicular Phase:</b>
+            The body prepares an egg for release and the
+            uterine lining begins to develop.
+        </li>
+
+        <li>
+            <b>Ovulation:</b>
+            An ovary releases an egg.
+        </li>
+
+        <li>
+            <b>Luteal Phase:</b>
+            Hormonal changes prepare the body for the
+            possibility of pregnancy.
+        </li>
+    </ul>
+
+
+    <h2 id="hygiene">3. Menstrual Hygiene</h2>
+
+    <p>Some important menstrual hygiene practices include:</p>
+
+    <ul>
+        <li>Change menstrual products regularly according to their instructions.</li>
+        <li>Wash your hands before and after changing products.</li>
+        <li>Clean the external genital area gently.</li>
+        <li>Dispose of used menstrual products properly.</li>
+        <li>Use clean and dry menstrual products.</li>
+    </ul>
+
+
+    <h2 id="symptoms">4. Common Menstrual Symptoms</h2>
+
+    <p>
+        Some people experience physical and emotional
+        changes around menstruation.
+    </p>
+
+    <ul>
+        <li>Abdominal cramps</li>
+        <li>Bloating</li>
+        <li>Breast tenderness</li>
+        <li>Headaches</li>
+        <li>Mood changes</li>
+        <li>Changes in energy levels</li>
+    </ul>
+
+
+    <h2 id="irregular">5. Understanding Irregular Periods</h2>
+
+    <p>
+        Menstrual cycles can vary from person to person.
+        Stress, hormonal changes, certain health conditions
+        and other factors can affect menstrual regularity.
+    </p>
+
+    <p>
+        If periods are frequently irregular, suddenly change
+        or cause concern, consult a qualified healthcare
+        professional.
+    </p>
+
+
+    <h2 id="myths">6. Menstrual Myths vs Facts</h2>
+
+    <div class="myth-box">
+
+        <p><b>Myth:</b> Periods are something to be ashamed of.</p>
+
+        <p><b>Fact:</b> Menstruation is a normal biological process.</p>
+
+        <hr>
+
+        <p><b>Myth:</b> Everyone has a 28-day cycle.</p>
+
+        <p><b>Fact:</b> Cycle lengths naturally vary between individuals.</p>
+
+        <hr>
+
+        <p><b>Myth:</b> Period pain should always be ignored.</p>
+
+        <p><b>Fact:</b> Severe or disruptive pain deserves medical attention.</p>
+
+    </div>
+
+</div>
+
+
+<!-- Bottom Awareness Section -->
+
+<div class="learn-footer">
+
+    <h2>Knowledge. Awareness. Confidence. 💗</h2>
+
+    <p>
+        Your menstrual health matters.
+        Never hesitate to seek reliable information
+        or professional medical guidance.
+    </p>
+
+    <a href="help.html">Visit Help Desk →</a>
+
+</div>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>

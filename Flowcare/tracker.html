@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .tracker-heading {
+    text-align: center;
+    padding: 30px;
+}
+
+.tracker-heading h1 {
+    color: #a65d7d;
+}
+
+.tracker-heading p {
+    color: #88747f;
+}
+
+
+/* Main Container */
+
+.tracker-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+
+/* Calendar Card */
+
+.calendar-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 20px;
+    width: 550px;
+}
+
+.calendar-card h2,
+.cycle-card h2,
+.history h2 {
+    color: #a65d7d;
+}
+
+
+/* Month */
+
+.month {
+    text-align: center;
+    color: #795b6b;
+}
+
+
+/* Calendar Table */
+
+.calendar {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.calendar th {
+    background-color: #f5e1eb;
+    color: #795b6b;
+    padding: 12px 5px;
+}
+
+.calendar td {
+    border: 1px solid #f3e5ec;
+    padding: 15px 5px;
+}
+
+.predicted {
+    background-color: #eac3d5;
+    color: #80445f;
+    border-radius: 5px;
+}
+.legend {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.pink-dot,
+.white-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+.pink-dot {
+    background-color: #eac3d5;
+}
+
+.white-dot {
+    background-color: #f5e1eb;
+}
+.cycle-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+}
+
+.info-box {
+    background-color: #fff3f7;
+    padding: 12px;
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.info-box h3 {
+    color: #b56a8c;
+}
+
+.info-box p {
+    font-size: 13px;
+}
+
+
+/* Period History */
+
+.history {
+    background-color: white;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #f0dce6;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.history-table th {
+    background-color: #f5e1eb;
+    color: #795b6b;
+}
+
+.history-table th,
+.history-table td {
+    padding: 13px;
+    border: 1px solid #f0dce6;
+}
+
+
+/* Reminder */
+
+.tracker-reminder {
+    background-color: #f6f0fa;
+    margin: 25px;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.tracker-reminder h2 {
+    color: #a65d7d;
+}
+
+.tracker-reminder p {
+    line-height: 1.6;
+}
+
+.tracker-button {
+    display: inline-block;
+    background-color: #bd7293;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+@media screen and (max-width: 768px) {
+
+    .tracker-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .calendar-card,
+    .cycle-card {
+        width: 85%;
+    }
+
+    .history {
+        overflow-x: auto;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <div class="tracker-container">
+
+    <!-- Calendar -->
+
+    <div class="calendar-card">
+
+        <h2>Monthly Calendar</h2>
+
+        <div class="month">
+            <h3>January 2027</h3>
+        </div>
+
+        <table class="calendar">
+
+            <tr>
+                <th>Sun</th>
+                <th>Mon</th>
+                <th>Tue</th>
+                <th>Wed</th>
+                <th>Thu</th>
+                <th>Fri</th>
+                <th>Sat</th>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td class="predicted">7</td>
+                <td class="predicted">8</td>
+                <td class="predicted">9</td>
+            </tr>
+
+            <tr>
+                <td class="predicted">10</td>
+                <td class="predicted">11</td>
+                <td>12</td>
+                <td>13</td>
+                <td>14</td>
+                <td>15</td>
+                <td>16</td>
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>18</td>
+                <td>19</td>
+                <td>20</td>
+                <td>21</td>
+                <td>22</td>
+                <td>23</td>
+            </tr>
+
+            <tr>
+                <td>24</td>
+                <td>25</td>
+                <td>26</td>
+                <td>27</td>
+                <td>28</td>
+                <td>29</td>
+                <td>30</td>
+            </tr>
+
+            <tr>
+                <td>31</td>
+            </tr>
+
+        </table>
+
+        <div class="legend">
+            <span class="pink-dot"></span> Expected period
+            <span class="white-dot"></span> Regular day
+        </div>
+
+    </div>
+
+
+    <!-- Cycle Info -->
+
+    <div class="cycle-card">
+
+        <h2>Cycle Summary</h2>
+
+        <div class="info-box">
+            <h3>28 Days</h3>
+            <p>Average Cycle Length</p>
+        </div>
+
+        <div class="info-box">
+            <h3>5 Days</h3>
+            <p>Average Period Duration</p>
+        </div>
+
+        <div class="info-box">
+            <h3>7 January</h3>
+            <p>Expected Next Period</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- History -->
+
+<div class="history">
+
+    <h2>Period History</h2>
+
+    <table class="history-table">
+
+        <tr>
+            <th>Month</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Duration</th>
+        </tr>
+
+        <tr>
+            <td>December 2026</td>
+            <td>10 Dec</td>
+            <td>14 Dec</td>
+            <td>5 Days</td>
+        </tr>
+
+        <tr>
+            <td>November 2026</td>
+            <td>12 Nov</td>
+            <td>16 Nov</td>
+            <td>5 Days</td>
+        </tr>
+
+        <tr>
+            <td>October 2026</td>
+            <td>15 Oct</td>
+            <td>19 Oct</td>
+            <td>5 Days</td>
+        </tr>
+
+    </table>
+
+</div>
+
+
+<!-- Reminder Section -->
+
+<div class="tracker-reminder">
+
+    <h2>🌿 Remember</h2>
+
+    <p>
+        Every menstrual cycle is different.
+        Predicted dates are only estimates.
+        Keep recording your cycle to understand
+        your individual patterns.
+    </p>
+
+    <a href="journal.html" class="tracker-button">
+        Add Personal Notes
+    </a>
+
+</div>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>

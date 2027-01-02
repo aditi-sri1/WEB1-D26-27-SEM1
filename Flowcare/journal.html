@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .journal-heading {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.journal-heading h1 {
+    color: #a65d7d;
+    font-size: 30px;
+}
+
+.journal-heading p {
+    color: #88747f;
+}
+
+.journal-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px 30px;
+}
+.journal-form {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 12px;
+    padding: 25px;
+    width: 45%;
+    box-shadow: 0px 3px 8px #eadce3;
+}
+
+.journal-form h2 {
+    color: #a65d7d;
+}
+
+.journal-form p {
+    color: #88747f;
+    font-size: 14px;
+}
+
+.journal-form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #795b6b;
+    font-weight: bold;
+}
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e5cbd8;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.journal-form textarea {
+    resize: vertical;
+}
+
+.journal-form input[type="submit"] {
+    background-color: #bd7293;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.journal-form input[type="submit"]:hover {
+    background-color: #995473;
+}
+.previous-entries {
+    width: 40%;
+}
+
+.previous-entries h2 {
+    color: #a65d7d;
+}
+
+.entry-card {
+    background-color: white;
+    border: 1px solid #f0dce6;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0px 2px 6px #eadce3;
+}
+
+.entry-card h3 {
+    color: #a65d7d;
+    margin-top: 0;
+}
+
+.entry-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #65535e;
+}
+
+.entry-date {
+    color: #a27b8e !important;
+}
+
+.mood-tag {
+    display: inline-block;
+    background-color: #f5e1eb;
+    color: #995473;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.privacy-note {
+    background-color: #f6f0fa;
+    margin: 25px 30px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.privacy-note h3 {
+    color: #a65d7d;
+}
+
+.privacy-note p {
+    color: #806c77;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .journal-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .journal-form,
+    .previous-entries {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><img src="assets/logo.svg" alt="Logo" height="20px"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <div class="journal-heading">
+    <h1>My Personal Journal 🌸</h1>
+    <p>A little space to record your thoughts, feelings and daily experiences.</p>
+</div>
+
+
+<!-- Journal Main Section -->
+<div class="journal-container">
+
+    <!-- Write Notes Section -->
+    <div class="journal-form">
+
+        <h2>Write Your Daily Notes 📝</h2>
+        <p>Take a moment to check in with yourself.</p>
+
+        <form>
+
+            <label for="date">Date</label>
+            <input type="date" id="date">
+
+            <label for="mood">How are you feeling today?</label>
+            <select id="mood">
+                <option>Select your mood</option>
+                <option>Happy 😊</option>
+                <option>Calm 🌿</option>
+                <option>Tired 😴</option>
+                <option>Stressed 😟</option>
+                <option>Energetic ⚡</option>
+            </select>
+
+            <label for="symptoms">General Observations</label>
+            <input type="text" id="symptoms"
+            placeholder="Any symptoms or changes you noticed?">
+
+            <label for="notes">Your Personal Notes</label>
+            <textarea id="notes" rows="7"
+            placeholder="Write whatever is on your mind..."></textarea>
+
+            <input type="submit" value="Save My Notes">
+
+        </form>
+
+    </div>
+
+    <div class="previous-entries">
+
+        <h2>Previous Entries 📖</h2>
+
+        <div class="entry-card">
+            <h3>My Day 🌷</h3>
+            <p class="entry-date">28 December 2026</p>
+            <p>
+                Had a peaceful day. Took some time to relax
+                and focus on my wellbeing.
+            </p>
+            <span class="mood-tag">Mood: Calm</span>
+        </div>
+
+
+        <div class="entry-card">
+            <h3>Daily Check-in 🌼</h3>
+            <p class="entry-date">26 December 2026</p>
+            <p>
+                Felt a little tired today. Made sure to get
+                enough rest and stay hydrated.
+            </p>
+            <span class="mood-tag">Mood: Tired</span>
+        </div>
+
+
+        <div class="entry-card">
+            <h3>A Fresh Start 💗</h3>
+            <p class="entry-date">24 December 2026</p>
+            <p>
+                Started recording my daily observations
+                and learning more about menstrual health.
+            </p>
+            <span class="mood-tag">Mood: Happy</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="privacy-note">
+    <h3>🔒 A Note About Privacy</h3>
+    <p>
+        Your personal thoughts deserve privacy.
+        This demonstration journal does not store entries.
+    </p>
+</div>
+    <hr>
+    <footer style="padding: 10px; text-align: center; background-color: #f1f1f1;">
+        <p>&copy; 2024 Flowcare. All rights reserved. Developed by Aditi Srivastava. Contact: info@flowcare.com</p>
+    </footer>
+</body>
+</html>
